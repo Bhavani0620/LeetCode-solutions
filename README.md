@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Bhavani0620/LeetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Bhavani0620/LeetCode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Bhavani0620/LeetCode-solutions/tree/master/0268-missing-number) |
+| [0330-patching-array](https://github.com/Bhavani0620/LeetCode-solutions/tree/master/0330-patching-array) |
 | [1672-richest-customer-wealth](https://github.com/Bhavani0620/LeetCode-solutions/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
 |  |
@@ -78,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Bhavani0620/LeetCode-solutions/tree/master/1672-richest-customer-wealth) |
+## Greedy
+|  |
+| ------- |
+| [0330-patching-array](https://github.com/Bhavani0620/LeetCode-solutions/tree/master/0330-patching-array) |
 <!---LeetCode Topics End-->
